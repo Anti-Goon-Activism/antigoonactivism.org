@@ -55,6 +55,14 @@
     footer { border-top: 2px solid #000; }
     footer.section-dark { border-top-color: #fff; }
 
+    /* Essay: On Gooning */
+    .essay-title { padding: 72px 0; }
+    .essay-title h2 { font-size: clamp(3rem, 7vw, 6rem); line-height: 1.05; font-weight: 800; text-transform: uppercase; letter-spacing: -0.5px; margin: 0; }
+    .essay-part { min-height: 100dvh; display: flex; align-items: center; }
+    .essay-part .essay-num { font-size: clamp(3rem, 6vw, 5rem); font-weight: 800; line-height: 1; margin-bottom: 1.5rem; }
+    .essay-part p { font-size: clamp(1.05rem, 1.6vw, 1.2rem); line-height: 1.7; max-width: 65ch; margin-bottom: 1.25rem; }
+    .essay-part p:last-child { margin-bottom: 0; }
+
     /* Utility */
     .underline-thick { text-decoration: underline; text-decoration-thickness: 4px; text-underline-offset: 6px; }
   </style>
@@ -110,9 +118,8 @@
       </button>
       <div class="collapse navbar-collapse" id="nav">
         <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#why-harm">Why It’s Harmful</a></li>
-          <li class="nav-item"><a class="nav-link" href="#subscribe">Stay Connected</a></li>
+          <li class="nav-item"><a class="nav-link" href="#on-gooning">On Gooning</a></li>
+          <li class="nav-item"><a class="nav-link" href="#join">Join Us</a></li>
           <li class="nav-item"><a class="nav-link" href="#donate">Donate</a></li>
         </ul>
         <a href="https://www.zeffy.com/en-US/ticketing/become-an-anti-goon-activist" class="btn btn-outline-dark ms-lg-3">Become a Member</a>
@@ -134,120 +141,102 @@
     </div>
   </header>
 
-  <!-- About -->
-  <section id="about" class="section-light">
+  <!-- Essay: On Gooning -->
+  <section id="on-gooning" class="essay-title section-light">
     <div class="container">
       <div class="row justify-content-center">
-        <div class="col-lg-10">
-          <div class="row g-4 align-items-stretch">
-            <div class="col-md-6">
-              <div class="h-100 p-4 p-lg-5 border border-2 rounded-4">
-                <h2 class="fw-bold mb-3">About Us</h2>
-                <p>Anti Goon Activism (AGA) is a public charity focused on awareness, education, and practical support for individuals and communities affected by compulsive media use (sometimes referred to colloquially as “gooning”). We build evidence-informed programs that emphasize healthy habits, attention hygiene, and positive alternatives.</p>
-                <ul class="mt-3 mb-0">
-                  <li>Workshops for schools, parents, and employers</li>
-                  <li>Peer support groups and digital detox challenges</li>
-                  <li></span>Open-source toolkits for healthier media habits</li>
-                </ul>
-              </div>
-            </div>
-            <div class="col-md-6">
-              <div class="h-100 p-4 p-lg-5 border border-2 rounded-4">
-                <h2 class="fw-bold mb-3">Mission & Vision</h2>
-                <p>Our mission is to reduce harm from compulsive media behaviors by empowering people with knowledge, community, and practical skills. We envision a world where technology supports well-being rather than fragmenting attention and eroding relationships.</p>
-                <div class="row g-3 pt-2">
-                  <div class="col-sm-6">
-                    <div class="p-3 border rounded-3 h-100">
-                      <div class="small text-uppercase fw-bold">EIN</div>
-                      <div class="fs-5">39-4484651</div>
-                    </div>
-                  </div>
-                  <div class="col-sm-6">
-                    <div class="p-3 border rounded-3 h-100">
-                      <div class="small text-uppercase fw-bold">Status</div>
-                      <div class="fs-5">501(c)(3) Public Charity</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+        <div class="col-lg-8">
+          <h2>On Gooning</h2>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Why Harmful -->
-  <section id="why-harm" class="section-dark">
+  <section id="on-gooning-1" class="essay-part section-dark">
     <div class="container">
       <div class="row justify-content-center">
-        <div class="col-lg-10">
-          <h2 class="fw-bold mb-4">Why “Gooning” & Compulsive Media Use Can Be Harmful</h2>
-          <div class="row g-4">
-            <div class="col-md-6">
-              <div class="card section-dark p-4 h-100">
-                <h3 class="h5 fw-bold">Attention & Productivity</h3>
-                <p class="mb-2">Constant novelty-seeking can dysregulate the brain’s reward systems and shorten attention spans, leading to task-switching, procrastination, and poorer learning.</p>
-                <ul class="mb-0">
-                  <li></span>More interruptions → lower deep work time</li>
-                  <li></span>Habit loops make quitting harder over time</li>
-                </ul>
-              </div>
-            </div>
-            <div class="col-md-6">
-              <div class="card section-dark p-4 h-100">
-                <h3 class="h5 fw-bold">Mood & Sleep</h3>
-                <p class="mb-2">Late-night scrolling and overstimulation can worsen sleep quality and correlate with anxiety and low mood—especially when used to cope with stress.</p>
-                <ul class="mb-0">
-                  <li></span>Blue light and arousal delay melatonin</li>
-                  <li></span>Doomscrolling increases stress reactivity</li>
-                </ul>
-              </div>
-            </div>
-            <div class="col-md-6">
-              <div class="card section-dark p-4 h-100">
-                <h3 class="h5 fw-bold">Relationships</h3>
-                <p class="mb-2">Excessive solo media use can replace in-person connection, reduce intimacy, and create secrecy or conflict with partners or family.</p>
-                <ul class="mb-0">
-                  <li></span>Less presence during shared time</li>
-                  <li></span>Isolation and avoidance patterns</li>
-                </ul>
-              </div>
-            </div>
-            <div class="col-md-6">
-              <div class="card section-dark p-4 h-100">
-                <h3 class="h5 fw-bold">Physical Health</h3>
-                <p class="mb-2">Sedentary routines, irregular meals, and disrupted circadian rhythms associated with binge-like media sessions can affect overall health and energy.</p>
-                <ul class="mb-0">
-                  <li></span>More sitting, less movement</li>
-                  <li></span>Irregular sleep–wake cycles</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <p class="mt-4 mb-0"><em>Note:</em> If media use is causing significant distress or impairment, consider speaking with a qualified health professional. AGA provides education and peer support; we do not offer medical treatment.</p>
+        <div class="col-lg-8">
+          <div class="essay-num">1</div>
+          <p>Ask a child for their favorite dinosaur and be met with a world of a response. Charming. Ask a teenager for their favorite video game and receive exegesis. Understandable. Ask an adult human for their favorite erotic performer or author and be treated to a lecture on their creases and crevices.</p>
+          <p>Along the journey from dinosaur to Donkey Kong to double penetration, foolishness once concealed by childish wonder congeals and becomes something that one must remove thoroughly in the shower before it is identified by one's fellows.</p>
+          <p>The consumptive mode of relating is all a child knows. The child asks their soon-to-be friend: "What is your favorite color?" and the inner truth of the answer is not relevant so much as the relation found between two toddlers who now share a little world of imagination.</p>
+          <p>What is suffering? What is shared triumph and heartbreak? The child stares at you and blinks.</p>
+          <p>Fast forward forty years and the landscape is quite different. The child who has not stepped away from the embrace of their mother and the shield of their father may yet blink with curdled innocence.</p>
+          <p>The twin rivers, consumption and production, find their endless confluence in the stream that knows no time and only a single eternal moment. One river receives by giving and the other gives by receiving. The shallow feigns depth and the deep conceals itself with a shallow illusion.</p>
+          <p>Far from simple self-stimulation to pornographic content, gooning points towards a far more complex network of streams and estuaries. A jester hangs the word in bold over the entrance and welcomes your clownish desires. Endless navigable rivers lie uncharted beyond the folds of the circus tent and on its banks many fools have run around, their bones left for the next unfortunate traveler to discover.</p>
+          <p>Better one should paddle upstream with all one's might, that one's outstretched arm should overpower the clown, that even their capsized canoes remain a refuge for themselves and their passengers. Better one should never venture within! Better yet one should NEVER GOON!</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Mailing List Subscribe Section -->
-  <section id="subscribe" class="section-light">
+  <section id="on-gooning-2" class="essay-part section-light">
     <div class="container">
       <div class="row justify-content-center">
-	<div class="col-lg-8 text-center">
-	  <h2 class="fw-bold mb-3">Stay Connected</h2>
-	  <p class="lead mb-4">Join our mailing list to receive updates about new programs, workshops, and community initiatives from Anti Goon Activism.</p>
-	  <form class="row g-3 justify-content-center" action="https://antigoonactivism.us11.list-manage.com/subscribe/post?u=ce49e6e012c347e2c6d105ddb&amp;id=e1c5587fcd&amp;f_id=00239be0f0" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" target="_blank">
-	    <div class="col-md-8 col-sm-10">
-	      <input type="email" name="EMAIL" class="form-control form-control-lg" placeholder="Enter your email address" required>
-	    </div>
-	    <div class="col-md-3 col-sm-10">
-	      <button type="submit" class="btn btn-dark btn-lg w-100">Subscribe</button>
-	    </div>
-	  </form>
-	  <p class="small text-muted mt-3 mb-0">We respect your privacy. Unsubscribe anytime.</p>
-	</div>
+        <div class="col-lg-8">
+          <div class="essay-num">2</div>
+          <p>Hold tight to the child you once were but let them run free on the playground. Keep watch of your child and do not lose sight of your smallness, but do not drown your greatness in your smallness.</p>
+          <p>What does the child know of innocence? It must be lost before knowledge of it can be found. Much of a thing is only understood by its absence. But object permanence comes sooner to some than others.</p>
+          <p>What does a human know of hunger after a feast? I say that one should fast so that one may gain knowledge of the hungry.</p>
+          <p>What does a human know of boredom after novelty feeds? An endless stream feeds a bottomless stomach and we certainly know how to chew our cud well. Let our hooves be split that we may be led to the ritual slaughterhouse!</p>
+          <p>What does a human know of humanity after gooning? A beast one becomes and only beastly relations must follow!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="on-gooning-3" class="essay-part section-dark">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="essay-num">3</div>
+          <p>I say one should give thanks for being led down to the river. Dreams to the human being these streams and rivers once were and long have we coveted even the swimmer, and how much more the one who steers their simple canoe?</p>
+          <p>Certainly, there is much skill in navigation, especially in rough seas and choppy water, but a skill issue is its true nature. Long has the human being wailed and called out in self-pity that the gods have cursed their soul. "There must be a great council in the heavens plotting and praying on my downfall," the human cries as they suck their thumb and play with toys. A poor excuse for a lack of skill this self-pity was and yet remains!</p>
+          <p>Tough sailing makes for tough sailors and fear of the heights has no better cure than ascension.</p>
+          <p>To be thrown from the deck and tossed out to sea: this is not the lowest of fortunes. To rot on the shores of the circus with nary a clown to even mock you in soliloquy, that indeed, my friends, is a far lower pit in which to tumble.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="on-gooning-4" class="essay-part section-light">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="essay-num">4</div>
+          <p>"Retreat to the mountains!" cry the fearful. "For there are no rivers and boats and novelty feeds up on their cold peaks. We will huddle together for warmth around fires until the spring breeze rouses us from our hibernation and all the time keep an eye on all the ruckus in the valleys."</p>
+          <p>"Wait out the flood in the mountains with us and our companions. We will sing old songs and weep as we watch the flood waters rise up to our doorstep. Keep your silly canoes and riverboats and container ships for yourselves. We and our associates will remain planted on dry land. Icy it may become and remain, but we know ice well, and our mothers and fathers knew ice, and even the hardest ice will melt when the warmth returns."</p>
+          <p>"We will huddle together for warmth when we lack fuel. And when the weary refugees from the valleys arrive at our doorstep, we will lecture them, and then we will scold them, and then we will allow them to join us in the huddle. For they will have no choice! Tales of the circus on the river they will share and we will listen soberly, knowingly, unknowingly, silently, dispassionately, only reserving judgement for when it most pleases us, but know that judgement is never pleasing but rather our somber duty and burden to carry up to the mountains with our flock."</p>
+          <p>"Not skill, but luck. Not courage, but foolishness. Not a river, but a conveyor belt to the factory in the shadow of the valley of death! One becomes nauseated on a boat because the river is bad for one's health. One meets the clowns because one seeks a mirror. Sea legs are for the doomed fools who cannot brave the mountain air."</p>
+          <p>But I say to you: These are the words of a coward.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="on-gooning-5" class="essay-part section-dark">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="essay-num">5</div>
+          <p>Let go of your fear as you cross through the waterfall. Behind the looking glass you will only find other human beings. Peer into the water when you reach a calm estuary and you will only find your own reflection.</p>
+          <p>Rivers, streams, and seas find their origins in the mountains, but they descend roaringly into the valley to fearlessly collide with one another, making space for the human being to join this network and travel as they please.</p>
+          <p>What one can only reach in moral allegory in the mountains, one can consume endlessly in the valley. This choice remains eternal for the courageous! In one endless moment either stream invites us to paddle along. One is themselves in this moment, their very identity sits in the stream.</p>
+          <p>The gooner finds themselves resident in the circus tent, but their time is not yet over! While the water flows through the stream, their bones have not found their final resting place.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join Us -->
+  <section id="join" class="section-light">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 text-center">
+          <h2 class="fw-bold mb-3">JOIN US</h2>
+          <p class="lead mb-4">Become an Anti Goon Activist</p>
+          <a href="https://discord.gg/g35DjRsa4U" class="btn btn-dark btn-lg fw-bold">Join our Discord</a>
+        </div>
       </div>
     </div>
   </section>
@@ -258,9 +247,10 @@
       <div class="row justify-content-center">
         <div class="col-lg-8 text-center">
           <h2 class="fw-bold mb-3">Support the Movement</h2>
-          <p class="lead mb-4">Your donation helps us create free resources, run community workshops, and scale peer support. Every contribution makes a difference.</p>
+          <p class="lead mb-4">Your donation will end gooning.</p>
           <div class="d-grid gap-3 d-sm-flex justify-content-sm-center">
             <a class="btn btn-light btn-lg fw-bold" href="https://www.zeffy.com/en-US/donation-form/gooning-is-harmful" role="button" aria-label="Donate">Donate</a>
+            <a class="btn btn-outline-light btn-lg" href="https://www.zeffy.com/en-US/ticketing/become-an-anti-goon-activist" role="button">Become a Member</a>
           </div>
           <p class="small mt-4 mb-0">Prefer to give by check, donor-advised fund, or corporate match? <a class="link-light" href="mailto:nevergoon@antigoonactivism.org">Contact us</a>.</p>
         </div>
@@ -274,8 +264,9 @@
       <div class="row align-items-center">
         <div class="col-md-8">
           <div class="small">
-            <strong>Anti Goon Activism (AGA)</strong> · EIN: <strong>39-4484651</strong><br />
-            AGA is a 501(c)(3) public charity. <strong>Donations are tax-deductible to the fullest extent allowed by law.</strong>
+            <strong>AGA Foundation Inc d/b/a Anti Goon Activism</strong> · EIN: <strong>39-4484651</strong><br />
+            AGA is a 501(c)(3) public charity. <strong>Donations are tax-deductible to the fullest extent allowed by law.</strong><br />
+            &copy; 2026 AGA Foundation Inc · All rights reserved.
           </div>
         </div>
         <div class="col-md-4 text-md-end mt-3 mt-md-0">
